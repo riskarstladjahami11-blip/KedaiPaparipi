@@ -1,0 +1,270 @@
+/* Struk Thermal CSS - public/nimad/src/css/struk.css */
+
+.struk-container {
+    width: 62mm;
+    margin: 0 auto;
+    padding: 2mm 1mm;
+    font-family: 'Courier New', monospace;
+    color: #000;
+    position: relative;
+    background: white;
+    font-size: 10px;
+    line-height: 1.2;
+    border: 1px solid #ddd;
+    overflow: hidden;
+    /* Penting untuk watermark */
+}
+
+/* Watermark Logo - Diagonal dari kanan atas ke kiri bawah */
+.struk-watermark-logo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.watermark-image {
+    width: 60mm !important;
+    height: auto !important;
+    opacity: 0.08 !important;
+    filter: grayscale(100%) !important;
+    transform: rotate(-45deg) !important;
+    max-width: none !important;
+    max-height: none !important;
+}
+
+/* Watermark Text Backup */
+.struk-watermark {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    font-size: 18px;
+    font-weight: bold;
+    white-space: nowrap;
+    z-index: 1;
+    pointer-events: none;
+    letter-spacing: 2px;
+}
+
+/* Content Area */
+.struk-content {
+    position: relative;
+    z-index: 10;
+}
+
+/* Header */
+.struk-header {
+    text-align: center;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed #000;
+    background: rgba(255, 255, 255, 0.95);
+    position: relative;
+    z-index: 11;
+}
+
+.struk-logo {
+    width: 25px;
+    height: 25px;
+    margin: 0 auto 6px;
+    display: block;
+}
+
+.struk-title {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 4px 0;
+    letter-spacing: 0.5px;
+}
+
+.struk-subtitle {
+    font-size: 9px;
+    margin: 2px 0;
+}
+
+.struk-location {
+    font-size: 8px;
+    font-style: italic;
+    margin: 2px 0;
+}
+
+/* Status Badge */
+.struk-status {
+    text-align: center;
+    margin: 12px 0;
+    padding: 6px 0;
+    border: 1px solid #000;
+    background: rgba(255, 255, 255, 0.95);
+    position: relative;
+    z-index: 11;
+}
+
+.struk-status-badge {
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.struk-status-disetujui {
+    background: #000;
+    color: #fff;
+}
+
+.struk-status-ditolak {
+    background: #fff;
+    color: #000;
+    border: 2px solid #000;
+}
+
+/* Info Sections */
+.struk-section {
+    margin: 10px 0;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 6px;
+    background: rgba(255, 255, 255, 0.9);
+    position: relative;
+    z-index: 11;
+}
+
+.struk-section:last-child {
+    border-bottom: none;
+}
+
+.struk-section-title {
+    font-size: 10px;
+    font-weight: bold;
+    margin-bottom: 6px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.struk-info-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2px;
+    align-items: flex-start;
+}
+
+.struk-info-label {
+    font-weight: bold;
+    font-size: 9px;
+    flex: 0 0 auto;
+    width: 32%;
+    padding-right: 2px;
+}
+
+.struk-info-value {
+    font-size: 9px;
+    flex: 1;
+    text-align: right;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+/* Special Styling */
+.struk-booking-id {
+    text-align: center;
+    font-weight: bold;
+    font-size: 11px;
+    background: #000;
+    color: #fff;
+    padding: 4px;
+    margin: 6px 0;
+    position: relative;
+    z-index: 11;
+}
+
+.struk-date-time {
+    font-weight: bold;
+}
+
+.struk-center {
+    text-align: center;
+}
+
+.struk-bold {
+    font-weight: bold;
+}
+
+/* Divider */
+.struk-divider {
+    border-bottom: 1px dashed #000;
+    margin: 8px 0;
+    position: relative;
+    z-index: 11;
+}
+
+.struk-divider-solid {
+    border-bottom: 1px solid #000;
+    margin: 6px 0;
+    position: relative;
+    z-index: 11;
+}
+
+/* Footer */
+.struk-footer {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 7px;
+    color: #666;
+    background: rgba(255, 255, 255, 0.95);
+    position: relative;
+    z-index: 11;
+}
+
+.struk-footer-text {
+    line-height: 1.3;
+    margin-bottom: 6px;
+}
+
+.struk-thank-you {
+    font-size: 9px;
+    font-weight: bold;
+    margin: 8px 0;
+    text-align: center;
+    text-transform: uppercase;
+    background: rgba(255, 255, 255, 0.95);
+    position: relative;
+    z-index: 11;
+}
+
+/* Print Styles */
+@media print {
+    .struk-container {
+        border: none;
+        margin: 0;
+        padding: 3mm 2mm;
+        width: 70mm;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    .struk-info-value {
+        font-size: 8px;
+    }
+
+    .struk-info-label {
+        font-size: 8px;
+    }
+
+    .watermark-image {
+        width: 55mm !important;
+        opacity: 0.05 !important;
+    }
+
+    .struk-content {
+        background: rgba(255, 255, 255, 0.95);
+    }
+}
